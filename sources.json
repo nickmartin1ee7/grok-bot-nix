@@ -1,24 +1,24 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "sources": {
     "x86_64-linux": {
       "deb": {
-        "url": "https://downloads.cursor.com/grokbot/stable/fd3906fbeb1f383346b9c167b2b22d40422251d0/linux/x64/grok-bot_1.9.0_amd64.deb",
-        "hash": "sha256-K/1yjkxAuF5/zCFKKQYyZs+UTiDvu5ULysdeeHW8kiQ="
+        "url": "https://downloads.cursor.com/grokbot/stable/35a0afd23683a14e237975c9d255c531d79ef423/linux/x64/grok-bot_1.10.0_amd64.deb",
+        "hash": "sha256-nW9lElGz4olnnYlub3MgOmcYujglHRYSkxL6KA+npqs="
       },
       "rpm": {
-        "url": "https://downloads.cursor.com/grokbot/stable/fd3906fbeb1f383346b9c167b2b22d40422251d0/linux/x64/grok-bot-1.9.0-1.x86_64.rpm",
-        "hash": "sha256-Gr5fj9+22r81rtsdMq5XpxeR9Mv34qSya+fuT3UPZgg="
+        "url": "https://downloads.cursor.com/grokbot/stable/35a0afd23683a14e237975c9d255c531d79ef423/linux/x64/grok-bot-1.10.0-1.x86_64.rpm",
+        "hash": "sha256-q5rsQtYNhQ25Zok5bZBwgRTTUiUOiagSLUQP8cHRbeY="
       },
       "appimage": {
-        "url": "https://downloads.cursor.com/grokbot/stable/fd3906fbeb1f383346b9c167b2b22d40422251d0/linux/x64/Grok_Bot_1.9.0.AppImage",
-        "hash": "sha256-ltX6Ta9Y91kerS4QO2s+gfVXeWQidDKIz1DNc/u9UD4="
+        "url": "https://downloads.cursor.com/grokbot/stable/35a0afd23683a14e237975c9d255c531d79ef423/linux/x64/Grok_Bot_1.10.0.AppImage",
+        "hash": "sha256-8dd2jJzZjMcMUJ5CRBlOvEy82ZYYQhpCQ5gp4NtGbDk="
       }
     },
     "aarch64-linux": {
       "deb": {
-        "url": "https://downloads.cursor.com/grokbot/stable/fd3906fbeb1f383346b9c167b2b22d40422251d0/linux/arm64/grok-bot_1.9.0_arm64.deb",
-        "hash": "sha256-VjMUhqnFs0BSrreN9iwuvbv8s6ehxlsASIsW3Thi4II="
+        "url": "https://downloads.cursor.com/grokbot/stable/35a0afd23683a14e237975c9d255c531d79ef423/linux/arm64/grok-bot_1.10.0_arm64.deb",
+        "hash": "sha256-oj04kd6pbHozrIX6ENBp/SEiswYKnEsdjCpyX/2aSh0="
       }
     }
   }
